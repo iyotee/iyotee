@@ -1,0 +1,110 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 420" role="img" aria-label="Satoshiba">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0d0221"/>
+      <stop offset="0.6" stop-color="#3b0f6f"/>
+      <stop offset="1" stop-color="#ff2e97"/>
+    </linearGradient>
+    <linearGradient id="sun" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffe066"/>
+      <stop offset="1" stop-color="#ff2e97"/>
+    </linearGradient>
+    <linearGradient id="trail">
+      <stop offset="0" stop-color="#fff" stop-opacity="0"/>
+      <stop offset="1" stop-color="#fff"/>
+    </linearGradient>
+    <clipPath id="round"><rect width="1200" height="420" rx="20"/></clipPath>
+    <clipPath id="floor"><rect y="300" width="1200" height="120"/></clipPath>
+  </defs>
+  <style>
+    .star { fill: #fff; animation: twinkle 3s ease-in-out infinite; }
+    .b { animation-delay: -1s; }
+    .c { animation-delay: -2s; }
+    .title { font: 900 96px 'Courier New', monospace; text-anchor: middle; letter-spacing: 8px; }
+    .g1 { animation: glitch1 4s steps(1) infinite; }
+    .g2 { animation: glitch2 4s steps(1) infinite; }
+    .sub { font: 700 22px 'Courier New', monospace; text-anchor: middle; letter-spacing: 5px; }
+    .sun { animation: pulse 5s ease-in-out infinite; }
+    .shoot { opacity: 0; animation: shoot 6s linear infinite; }
+    .late { animation-delay: 3s; }
+    .flag { animation: bob 3s ease-in-out infinite; }
+    @keyframes twinkle { 50% { opacity: .15; } }
+    @keyframes pulse { 50% { opacity: .8; } }
+    @keyframes bob { 50% { transform: translateY(-8px); } }
+    @keyframes glitch1 {
+      0%, 100% { transform: translate(-3px, 0); }
+      46% { transform: translate(-12px, 3px); }
+      50% { transform: translate(7px, -3px); }
+      54% { transform: translate(-3px, 0); }
+    }
+    @keyframes glitch2 {
+      0%, 100% { transform: translate(3px, 0); }
+      46% { transform: translate(12px, -3px); }
+      50% { transform: translate(-7px, 3px); }
+      54% { transform: translate(3px, 0); }
+    }
+    @keyframes shoot {
+      0% { opacity: 0; transform: translate(0, 0); }
+      3% { opacity: 1; }
+      15%, 100% { opacity: 0; transform: translate(420px, 150px); }
+    }
+  </style>
+
+  <g clip-path="url(#round)">
+    <rect width="1200" height="420" fill="url(#sky)"/>
+
+    <circle class="star" cx="80" cy="60" r="2"/>
+    <circle class="star b" cx="170" cy="130" r="1.5"/>
+    <circle class="star c" cx="260" cy="45" r="2.5"/>
+    <circle class="star" cx="370" cy="95" r="1.5"/>
+    <circle class="star b" cx="480" cy="35" r="2"/>
+    <circle class="star c" cx="720" cy="40" r="2"/>
+    <circle class="star" cx="820" cy="90" r="1.5"/>
+    <circle class="star b" cx="930" cy="50" r="2.5"/>
+    <circle class="star c" cx="1030" cy="135" r="1.5"/>
+    <circle class="star" cx="1140" cy="175" r="2"/>
+
+    <g class="shoot"><path d="M100 30l80 29" stroke="url(#trail)" stroke-width="3"/></g>
+    <g class="shoot late"><path d="M650 20l80 29" stroke="url(#trail)" stroke-width="3"/></g>
+
+    <circle class="sun" cx="600" cy="205" r="125" fill="url(#sun)"/>
+    <g fill="#5b1a80">
+      <rect x="470" y="228" width="260" height="4"/>
+      <rect x="470" y="246" width="260" height="6"/>
+      <rect x="470" y="266" width="260" height="8"/>
+    </g>
+
+    <path d="M0 300L130 185L210 245L330 145L450 260L520 235L600 300L690 230L760 260L890 140L1000 240L1080 180L1200 300Z" fill="#1d0940"/>
+    <path d="M330 145L292 177L315 173L332 188L350 171L363 177ZM890 140L853 174L875 169L892 185L909 168L927 174ZM130 185L104 208L124 204L136 213L156 205ZM1080 180L1056 198L1076 196L1088 206L1101 201Z" fill="#e9f8ff"/>
+
+    <rect y="300" width="1200" height="120" fill="#0d0221"/>
+    <g clip-path="url(#floor)" stroke="#00f0ff" stroke-width="1.5" opacity=".75">
+      <path fill="none" d="M600 300V420M600 300L720 420M600 300L480 420M600 300L860 420M600 300L340 420M600 300L1040 420M600 300L160 420M600 300L1300 420M600 300L-100 420M600 300L1750 420M600 300L-550 420M600 300L2800 420M600 300L-1600 420"/>
+      <path d="M0 300H1200">
+        <animateTransform attributeName="transform" type="translate" values="0 0;0 120" dur="4s" begin="0s" calcMode="spline" keyTimes="0;1" keySplines=".6 0 1 .6" repeatCount="indefinite"/>
+      </path>
+      <path d="M0 300H1200">
+        <animateTransform attributeName="transform" type="translate" values="0 0;0 120" dur="4s" begin="-1s" calcMode="spline" keyTimes="0;1" keySplines=".6 0 1 .6" repeatCount="indefinite"/>
+      </path>
+      <path d="M0 300H1200">
+        <animateTransform attributeName="transform" type="translate" values="0 0;0 120" dur="4s" begin="-2s" calcMode="spline" keyTimes="0;1" keySplines=".6 0 1 .6" repeatCount="indefinite"/>
+      </path>
+      <path d="M0 300H1200">
+        <animateTransform attributeName="transform" type="translate" values="0 0;0 120" dur="4s" begin="-3s" calcMode="spline" keyTimes="0;1" keySplines=".6 0 1 .6" repeatCount="indefinite"/>
+      </path>
+    </g>
+    <path d="M0 300H1200" stroke="#00f0ff" stroke-width="3"/>
+
+    <g class="flag">
+      <rect x="1110" y="35" width="54" height="54" rx="8" fill="#e30613"/>
+      <path d="M1131 45h12v11h11v12h-11v11h-12v-11h-11v-12h11z" fill="#fff"/>
+    </g>
+
+    <text class="title g1" x="600" y="215" fill="#00f0ff">SATOSHIBA</text>
+    <text class="title g2" x="600" y="215" fill="#ff2e97">SATOSHIBA</text>
+    <text class="title" x="600" y="215" fill="#fff">SATOSHIBA</text>
+
+    <rect x="300" y="340" width="600" height="46" rx="23" fill="#0d0221" stroke="#ff2e97" stroke-width="2"/>
+    <text class="sub" x="600" y="370" fill="#fff">FULL-STACK DEV // SWISS MADE</text>
+  </g>
+</svg>

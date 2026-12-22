@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 330" role="img" aria-label="Satoshiba terminal">
+  <style>
+    text { font: 18px 'Courier New', monospace; fill: #e6e6ff; }
+    .p { fill: #ff2e97; }
+    .c { fill: #00f0ff; }
+    .ok { fill: #5dff9b; }
+    .l { opacity: 0; animation: show .3s ease-out forwards; }
+    .cursor { animation: blink 1s steps(1) infinite; }
+    .bar { transform: scaleX(0); transform-origin: 40px 0; animation: load 2s ease-in-out 3.2s forwards; }
+    @keyframes show { from { opacity: 0; transform: translateX(-12px); } to { opacity: 1; transform: none; } }
+    @keyframes blink { 50% { opacity: 0; } }
+    @keyframes load { to { transform: scaleX(1); } }
+  </style>
+  <rect x="2" y="2" width="896" height="326" rx="14" fill="#0d0221" stroke="#7c3aed" stroke-width="2"/>
+  <path d="M3 42H897" stroke="#7c3aed"/>
+  <circle cx="26" cy="22" r="7" fill="#ff5f56"/>
+  <circle cx="50" cy="22" r="7" fill="#ffbd2e"/>
+  <circle cx="74" cy="22" r="7" fill="#27c93f"/>
+  <text x="450" y="28" text-anchor="middle">satoshiba@alps: ~</text>
+
+  <text class="l" style="animation-delay:.4s" x="40" y="80"><tspan class="p">$</tspan> <tspan class="c">whoami</tspan></text>
+  <text class="l" style="animation-delay:1s" x="40" y="108">Full-stack dev, creative coder, open source contributor</text>
+  <text class="l" style="animation-delay:1.8s" x="40" y="146"><tspan class="p">$</tspan> <tspan class="c">brew coffee --size=XXL --play-music</tspan></text>
+  <text class="l" style="animation-delay:2.6s" x="40" y="174">Compiling caffeine into code...</text>
+  <rect x="40" y="188" width="500" height="14" rx="7" fill="#2a1252"/>
+  <rect class="bar" x="40" y="188" width="500" height="14" rx="7" fill="#ff2e97"/>
+  <text class="l ok" style="animation-delay:5.3s" x="40" y="230">[OK] Developer ready. 0 bugs, 42 undocumented features.</text>
+  <text class="l" style="animation-delay:6.1s" x="40" y="268"><tspan class="p">$</tspan> <tspan class="c">echo "Let's build something amazing together!"</tspan></text>
+  <text class="l" style="animation-delay:6.9s" x="40" y="300"><tspan class="p">$</tspan></text>
+  <rect class="cursor" x="64" y="285" width="11" height="19" fill="#00f0ff"/>
+</svg>
